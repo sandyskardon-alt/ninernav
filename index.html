@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NinerNav: UNCC Parking, Mobility &amp; Safety</title>
+<style>
+  :root { --green:#005035; --gold:#a49665; --ink:#1d2321; --muted:#5b6461; --bg:#f7f6f2; --neg:#b4532a; --mix:#c49a2c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  header { background:var(--green); color:#fff; padding:3rem 1.5rem 2.5rem; }
+  header .wrap, main { max-width:860px; margin:0 auto; }
+  header p { color:#dfe8e3; max-width:640px; }
+  h1 { margin:0 0 .5rem; font-size:2.1rem; }
+  h2 { color:var(--green); margin-top:2.5rem; border-bottom:2px solid var(--gold); padding-bottom:.3rem; }
+  main { padding:0 1.5rem 3rem; }
+  .scene { font-size:1.15rem; font-style:italic; background:#fff; border-left:5px solid var(--gold); padding:1rem 1.25rem; margin-top:2rem; }
+  .bar-row { display:grid; grid-template-columns: 1fr 3fr 3.5rem; gap:.75rem; align-items:center; margin:.8rem 0; }
+  .bar-row .label { font-size:.92rem; }
+  .track { background:#e4e2da; border-radius:4px; height:22px; overflow:hidden; }
+  .fill { height:100%; border-radius:4px; }
+  .neg { background:var(--neg); } .mix { background:var(--mix); }
+  .note { color:var(--muted); font-size:.88rem; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+  .card { background:#fff; border-radius:8px; padding:1rem 1.2rem; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin-top:0; color:var(--green); font-size:1.05rem; }
+  ul { padding-left:1.2rem; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 1rem; border-top:1px solid #ddd; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>NinerNav</h1>
+  <p>UNC Charlotte has too many students for too few parking spaces, plus uneven walkways and bike theft. NinerNav puts parking where it's needed most and fixes safety problems at the root, without adding surveillance.</p>
+  <p class="note" style="color:#cfdcd5">HCAI 2101 · Solutions for AI Impact project · Team 1</p>
+</div></header>
+<main>
+  <div class="scene">You paid for a permit, drove forty minutes, and you're still circling the deck while your class starts without you.</div>
+
+  <h2>What local coverage says</h2>
+  <p>Each of us ran an AI-assisted sentiment analysis on one local article, then checked it against our own experience. Scores rate the <strong>emotional intensity of each article's tone</strong> (0–10). They are not a survey of how many students are affected.</p>
+  <div class="bar-row"><span class="label">"Students struggle to find parking as enrollment peaks" (Niner Times) · Negative</span><div class="track"><div class="fill neg" style="width:70%"></div></div><span>7/10</span></div>
+  <div class="bar-row"><span class="label">"Central campus goes wheels-free, students skeptical" (Niner Times) · Mixed, leaning negative</span><div class="track"><div class="fill mix" style="width:50%"></div></div><span>5/10</span></div>
+  <div class="bar-row"><span class="label">"New survey for traffic safety feedback released for Charlotte residents" (WBTV) · Mixed</span><div class="track"><div class="fill mix" style="width:60%"></div></div><span>6/10</span></div>
+  <p class="note">Average intensity is 6/10. None of the three were positive. A student survey (anonymized and reported only in aggregate) is our next data step.</p>
+  <h2>What's driving it</h2>
+  <div class="cards">
+    <div class="card"><h3>Growth outpacing space</h3>Enrollment keeps rising, but parking hasn't kept up. Permits don't guarantee a spot.</div>
+    <div class="card"><h3>Getting around campus</h3>Uneven walkways cause trips, and the new wheels-free zone makes it harder to reach class on time.</div>
+    <div class="card"><h3>Theft vs. privacy</h3>Bikes get stolen and rarely recovered, and the proposed fix, Flock cameras, would track everyone.</div>
+  </div>
+
+  <h2>Who carries the burden</h2>
+  <ul>
+    <li><strong>Commuters</strong>, especially those who work or live far away, lose the most time when spaces fill up.</li>
+    <li><strong>Students with disabilities</strong>, for whom a far-off spot or a broken walkway isn't really accessible.</li>
+    <li><strong>Students with on-campus jobs</strong>, who are juggling work shifts between classes.</li>
+  </ul>
+
+  <h2>Our proposed solution</h2>
+  <div class="cards">
+    <div class="card"><h3>Priority parking pass</h3>Priority goes to students with disability or mobility needs, long commutes, or on-campus jobs. The criteria are public, and you can appeal.</div>
+    <div class="card"><h3>Safety without surveillance</h3>Secure bike storage, smart lock hubs, better lighting, a bike registry and walkway repairs, instead of cameras that record everyone.</div>
+    <div class="card"><h3>Student safety reports</h3>Students flag unsafe walkways, lots and crossings. AI groups the reports into hotspots, and people decide what to fix first.</div>
+  </div>
+
+  <h2>Our ethical guardrails</h2>
+  <ul>
+    <li>Priority is based on need, never on tuition or a student's "value" to the school.</li>
+    <li>No Flock cameras. Safety reports are anonymous.</li>
+    <li>Disability status is verified by the Office of Accessibility, which shares only yes or no.</li>
+    <li>Humans approve every pass and every repair, and every decision can be appealed.</li>
+  </ul>
+
+  <h2>Questions we're still working on</h2>
+  <ul>
+    <li>How many priority spaces can campus set aside without squeezing everyone else?</li>
+    <li>Who pays for bike storage and walkway repairs?</li>
+    <li>How do we reach students who won't fill out a report?</li>
+  </ul></main>
+<footer>Built for HCAI 2101 at UNC Charlotte. This page uses no cookies, trackers, analytics or external resources. All data is aggregate, and no individuals are identified.</footer>
+</body>
+</html>
